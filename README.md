@@ -504,3 +504,4 @@ No dependencies to install. Please keep it that way: veil's core should run anyw
 ## License
 
 Copyright 2026 Dhananjay Raghav. Licensed under the [Apache License 2.0](LICENSE).
+
