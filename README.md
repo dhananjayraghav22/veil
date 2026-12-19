@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/dhananjayraghav22/veil/actions/workflows/ci.yml/badge.svg)](https://github.com/dhananjayraghav22/veil/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
-![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen.svg)
 
 **Keep secrets and customer personal data out of AI coding agents.**
@@ -92,7 +92,7 @@ veil stopped this prompt because of an attached or mentioned file:
 
 ## Quick start
 
-Requirements: Python 3.9+ on macOS or Linux. Nothing to `pip install`.
+Requirements: Python 3.10+ on macOS or Linux. Nothing to `pip install`.
 
 ```bash
 git clone https://github.com/dhananjayraghav22/veil.git
@@ -476,7 +476,7 @@ Every change goes through a pull request into `main`. Two checks must pass befor
 
 | Check | Requires |
 |---|---|
-| **all-tests-passed** | The full test suite passes on Python 3.9, 3.10, 3.11, 3.12 and 3.13 (Linux) and 3.13 (macOS) |
+| **all-tests-passed** | The full test suite passes on Python 3.10, 3.11, 3.12 and 3.13 (Linux) and 3.13 (macOS) |
 | **pr-description** | A title of 10-72 characters that says what changed (not "Update", "fix" or "WIP"), and a concise description of 80-2000 characters with three filled-in sections: `## Summary`, `## Why`, `## Testing` |
 
 The [PR template](.github/pull_request_template.md) has the three sections. Editing a PR's

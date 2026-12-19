@@ -18,7 +18,7 @@ Usage:
   python3 veil.py exec -- CMD                  run CMD with placeholders filled in
   python3 veil.py hook AGENT EVENT             called by the agent (JSON on stdin)
 
-Only the Python standard library is used (Python 3.9+).
+Only the Python standard library is used (Python 3.10+).
 """
 
 import json
